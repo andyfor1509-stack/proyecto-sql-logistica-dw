@@ -1,0 +1,501 @@
+id_envio,fecha_despacho,fecha_prometida,fecha_entrega,ciudad_destino,region,transportista,categoria_producto,peso_kg,valor_declarado,costo_envio
+ENV-1000,2026-04-13,2026-04-16,2026-04-16,Pereira,Eje Cafetero,Servientrega,Deportes,2.13,1975082,17662
+ENV-1001,2026-06-29,2026-07-03,2026-07-03,Bucaramanga,Andina,Servientrega,Deportes,13.2,118869,34474
+ENV-1002,2026-04-03,2026-04-08,2026-04-07,Cali,Pacífica,Inter Rapidísimo,Tecnología,4.18,1885418,19015
+ENV-1003,2026-01-15,2026-01-17,2026-01-16,Armenia,Eje Cafetero,Servientrega,Moda,18.57,914807,39362
+ENV-1004,2026-04-17,2026-04-19,2026-04-19,Bucaramanga,Andina,Servientrega,Electrodomésticos,13.05,1804980,34276
+ENV-1005,2026-03-13,2026-03-18,2026-03-19,Cali,Pacífica,Servientrega,Electrodomésticos,17.17,247416,39164
+ENV-1006,2026-01-21,2026-01-25,2026-01-25,Barranquilla,Caribe,Coordinadora,Deportes,1.52,1414277,20815
+ENV-1007,2026-04-13,2026-04-16,2026-04-20,Bucaramanga,Andina,Envía,Electrodomésticos,2.58,1373263,18596
+ENV-1008,2026-05-02,2026-05-05,2026-05-09,Barranquilla,Caribe,Inter Rapidísimo,Tecnología,18.05,794971,37677
+ENV-1009,2026-03-16,2026-03-18,2026-03-22,Medellín,Andina,Inter Rapidísimo,Tecnología,2.27,310972,16363
+ENV-1010,2026-03-29,2026-04-02,2026-04-04,Medellín,Andina,Coordinadora,Deportes,2.25,1387057,18060
+ENV-1011,2026-04-27,2026-04-30,2026-05-02,Bogotá,Andina,Envía,Deportes,0.8,2278706,12960
+ENV-1012,2026-04-10,2026-04-14,2026-04-14,Pereira,Eje Cafetero,Inter Rapidísimo,Deportes,23.93,1945341,40105
+ENV-1013,2026-04-14,2026-04-18,2026-04-18,Bucaramanga,Andina,Servientrega,Moda,18.57,530757,41562
+ENV-1014,2026-06-01,2026-06-03,2026-06-07,Barranquilla,Caribe,Inter Rapidísimo,Electrodomésticos,9.15,2099376,27531
+ENV-1015,2026-05-11,2026-05-14,2026-05-16,Cali,Pacífica,Servientrega,Deportes,7.77,2324176,26756
+ENV-1016,2026-05-30,2026-06-04,2026-06-04,Medellín,Andina,Coordinadora,Hogar,9.07,1230111,26653
+ENV-1017,2026-02-22,2026-02-24,2026-02-25,Pereira,Eje Cafetero,Servientrega,Hogar,19.48,812524,40564
+ENV-1018,2026-01-02,2026-01-05,2026-01-05,Medellín,Andina,Inter Rapidísimo,Tecnología,16.7,1688312,32813
+ENV-1019,2026-03-29,2026-04-01,2026-04-03,Cali,Pacífica,Inter Rapidísimo,Electrodomésticos,5.04,2437919,19996
+ENV-1020,2026-06-07,2026-06-10,2026-06-10,Pereira,Eje Cafetero,Inter Rapidísimo,Deportes,4.77,1545948,18263
+ENV-1021,2026-02-07,2026-02-10,2026-02-10,Pereira,Eje Cafetero,Coordinadora,Hogar,2.91,2177786,17842
+ENV-1022,2026-05-10,2026-05-13,2026-05-17,Barranquilla,Caribe,Coordinadora,Electrodomésticos,16.68,2453630,39917
+ENV-1023,2026-01-21,2026-01-25,2026-01-25,Barranquilla,Caribe,Envía,Tecnología,19.23,900080,41076
+ENV-1024,2026-06-10,2026-06-12,2026-06-16,Bucaramanga,Andina,Inter Rapidísimo,Moda,6.99,1639918,22694
+ENV-1025,2026-02-27,2026-03-03,2026-03-07,Bucaramanga,Andina,Servientrega,Electrodomésticos,1.01,1687892,18383
+ENV-1026,2026-01-22,2026-01-27,2026-01-29,Cartagena,Caribe,Coordinadora,Electrodomésticos,2.51,518866,22588
+ENV-1027,2026-03-30,2026-04-02,2026-04-02,Armenia,Eje Cafetero,Inter Rapidísimo,Moda,24.21,1770322,40424
+ENV-1028,2026-02-18,2026-02-20,2026-02-24,Cartagena,Caribe,Inter Rapidísimo,Electrodomésticos,7.74,1408501,26399
+ENV-1029,2026-02-28,2026-03-03,2026-03-03,Bogotá,Andina,Coordinadora,Tecnología,19.35,753140,36981
+ENV-1030,2026-06-19,2026-06-21,2026-06-22,Medellín,Andina,Envía,Tecnología,15.8,237512,33460
+ENV-1031,2026-01-15,2026-01-19,2026-01-19,Bucaramanga,Andina,Coordinadora,Moda,9.86,1006703,28699
+ENV-1032,2026-06-24,2026-06-26,2026-06-26,Barranquilla,Caribe,Coordinadora,Deportes,5.54,1626074,25880
+ENV-1033,2026-02-20,2026-02-25,2026-02-27,Cali,Pacífica,Servientrega,Hogar,3.47,1860111,21080
+ENV-1034,2026-04-18,2026-04-23,2026-04-23,Barranquilla,Caribe,Servientrega,Deportes,15.57,1696143,40352
+ENV-1035,2026-02-24,2026-02-26,2026-02-26,Medellín,Andina,Envía,Electrodomésticos,19.48,236420,37876
+ENV-1036,2026-03-05,2026-03-07,2026-03-11,Cartagena,Caribe,Inter Rapidísimo,Hogar,16.28,755644,36134
+ENV-1037,2026-05-11,2026-05-13,2026-05-12,Barranquilla,Caribe,Coordinadora,Moda,13.49,1594420,35897
+ENV-1038,2026-02-20,2026-02-22,2026-02-26,Armenia,Eje Cafetero,Envía,Moda,1.53,2120915,15336
+ENV-1039,2026-05-15,2026-05-20,2026-05-21,Bogotá,Andina,Servientrega,Hogar,24.23,2399476,45184
+ENV-1040,2026-01-21,2026-01-24,2026-01-24,Medellín,Andina,Coordinadora,Tecnología,20.07,692341,40513
+ENV-1041,2026-03-14,2026-03-16,2026-03-16,Cartagena,Caribe,Inter Rapidísimo,Hogar,7.67,1565982,26319
+ENV-1042,2026-06-16,2026-06-18,2026-06-22,Armenia,Eje Cafetero,Servientrega,Electrodomésticos,24.51,2132342,47203
+ENV-1043,2026-01-18,2026-01-23,2026-01-22,Cali,Pacífica,Servientrega,Tecnología,15.25,2276984,36630
+ENV-1044,2026-05-12,2026-05-17,2026-05-16,Cartagena,Caribe,Servientrega,Moda,14.77,1246838,39846
+ENV-1045,2026-03-30,2026-04-03,2026-04-07,Pereira,Eje Cafetero,Envía,Hogar,18.83,2209563,36096
+ENV-1046,2026-03-01,2026-03-03,2026-03-05,Armenia,Eje Cafetero,Inter Rapidísimo,Deportes,20.39,330521,36070
+ENV-1047,2026-01-14,2026-01-18,2026-01-18,Armenia,Eje Cafetero,Coordinadora,Deportes,16.58,1032073,35066
+ENV-1048,2026-01-09,2026-01-14,2026-01-16,Bogotá,Andina,Envía,Electrodomésticos,3.64,1131787,16368
+ENV-1049,2026-03-31,2026-04-05,2026-04-05,Medellín,Andina,Envía,Deportes,8.79,258981,25048
+ENV-1050,2026-02-22,2026-02-25,2026-02-24,Cali,Pacífica,Envía,Hogar,23.24,2408040,42888
+ENV-1051,2026-05-10,2026-05-12,2026-05-11,Bogotá,Andina,Servientrega,Hogar,6.0,825926,21120
+ENV-1052,2026-03-25,2026-03-29,2026-03-30,Cartagena,Caribe,Inter Rapidísimo,Deportes,9.62,2429291,28542
+ENV-1053,2026-04-02,2026-04-07,2026-04-07,Bogotá,Andina,Envía,Hogar,11.09,2140588,25308
+ENV-1054,2026-04-21,2026-04-26,2026-04-25,Armenia,Eje Cafetero,Coordinadora,Electrodomésticos,11.27,55651,28375
+ENV-1055,2026-06-21,2026-06-25,2026-06-25,Medellín,Andina,Inter Rapidísimo,Tecnología,15.52,910363,31468
+ENV-1056,2026-01-08,2026-01-11,2026-01-11,Bucaramanga,Andina,Coordinadora,Electrodomésticos,23.61,482625,46024
+ENV-1057,2026-06-24,2026-06-29,2026-06-29,Bogotá,Andina,Inter Rapidísimo,Electrodomésticos,6.4,1243734,18696
+ENV-1058,2026-02-04,2026-02-06,2026-02-05,Pereira,Eje Cafetero,Coordinadora,Hogar,3.48,1417070,18560
+ENV-1059,2026-03-22,2026-03-27,2026-03-28,Bogotá,Andina,Servientrega,Tecnología,5.34,2475721,20249
+ENV-1060,2026-06-13,2026-06-15,2026-06-15,Cartagena,Caribe,Envía,Hogar,22.23,1521402,45176
+ENV-1061,2026-02-19,2026-02-23,2026-02-27,Cartagena,Caribe,Coordinadora,Moda,16.32,300948,39988
+ENV-1062,2026-04-14,2026-04-16,2026-04-16,Cali,Pacífica,Inter Rapidísimo,Hogar,7.5,1615057,22800
+ENV-1063,2026-05-12,2026-05-16,2026-05-20,Cartagena,Caribe,Envía,Hogar,20.49,906069,43088
+ENV-1064,2026-01-02,2026-01-04,2026-01-06,Barranquilla,Caribe,Envía,Hogar,21.6,1564825,43920
+ENV-1065,2026-05-14,2026-05-18,2026-05-18,Medellín,Andina,Inter Rapidísimo,Tecnología,21.24,901626,37989
+ENV-1066,2026-02-23,2026-02-25,2026-03-01,Medellín,Andina,Coordinadora,Hogar,23.01,908349,44218
+ENV-1067,2026-04-16,2026-04-19,2026-04-18,Bucaramanga,Andina,Servientrega,Tecnología,6.68,2206352,25868
+ENV-1068,2026-01-04,2026-01-06,2026-01-06,Bucaramanga,Andina,Servientrega,Deportes,19.0,1199424,42130
+ENV-1069,2026-02-23,2026-02-25,2026-02-25,Medellín,Andina,Coordinadora,Moda,11.78,151022,30068
+ENV-1070,2026-05-26,2026-05-29,2026-05-29,Pereira,Eje Cafetero,Envía,Tecnología,21.13,1506331,38856
+ENV-1071,2026-02-13,2026-02-18,2026-02-17,Bucaramanga,Andina,Envía,Deportes,18.35,825741,37520
+ENV-1072,2026-06-11,2026-06-16,2026-06-17,Cali,Pacífica,Envía,Tecnología,19.52,1940066,38424
+ENV-1073,2026-01-14,2026-01-16,2026-01-18,Cartagena,Caribe,Envía,Tecnología,16.58,515529,38396
+ENV-1074,2026-04-05,2026-04-08,2026-04-08,Medellín,Andina,Coordinadora,Moda,4.85,206445,21336
+ENV-1075,2026-02-17,2026-02-19,2026-02-19,Armenia,Eje Cafetero,Envía,Electrodomésticos,13.85,269605,30120
+ENV-1076,2026-01-15,2026-01-19,2026-01-19,Bucaramanga,Andina,Inter Rapidísimo,Electrodomésticos,24.62,2345199,42792
+ENV-1077,2026-02-09,2026-02-13,2026-02-13,Medellín,Andina,Envía,Tecnología,23.47,2391920,42664
+ENV-1078,2026-03-23,2026-03-25,2026-03-25,Barranquilla,Caribe,Servientrega,Hogar,1.56,729029,21859
+ENV-1079,2026-04-21,2026-04-26,2026-04-27,Bogotá,Andina,Envía,Deportes,4.54,1188051,17448
+ENV-1080,2026-02-22,2026-02-27,2026-03-01,Cartagena,Caribe,Coordinadora,Hogar,3.73,555370,24125
+ENV-1081,2026-01-24,2026-01-26,2026-01-27,Medellín,Andina,Servientrega,Hogar,18.29,1797374,40093
+ENV-1082,2026-06-03,2026-06-05,2026-06-04,Bogotá,Andina,Coordinadora,Tecnología,20.54,265972,38480
+ENV-1083,2026-05-04,2026-05-08,2026-05-07,Bucaramanga,Andina,Coordinadora,Tecnología,5.73,1786373,23495
+ENV-1084,2026-02-10,2026-02-15,2026-02-16,Bogotá,Andina,Servientrega,Tecnología,12.89,253944,30215
+ENV-1085,2026-06-06,2026-06-08,2026-06-10,Cartagena,Caribe,Coordinadora,Tecnología,21.1,1037382,46011
+ENV-1086,2026-01-15,2026-01-19,2026-01-20,Medellín,Andina,Coordinadora,Electrodomésticos,18.45,1736870,38472
+ENV-1087,2026-02-14,2026-02-19,2026-02-21,Barranquilla,Caribe,Envía,Tecnología,13.78,1406303,34536
+ENV-1088,2026-03-06,2026-03-09,2026-03-11,Pereira,Eje Cafetero,Inter Rapidísimo,Electrodomésticos,14.96,52461,29879
+ENV-1089,2026-03-30,2026-04-03,2026-04-07,Bucaramanga,Andina,Coordinadora,Electrodomésticos,12.95,517501,32592
+ENV-1090,2026-03-12,2026-03-17,2026-03-17,Medellín,Andina,Coordinadora,Tecnología,7.79,1242162,25040
+ENV-1091,2026-01-09,2026-01-14,2026-01-16,Cartagena,Caribe,Coordinadora,Moda,14.34,1091161,37493
+ENV-1092,2026-03-29,2026-04-02,2026-04-02,Bucaramanga,Andina,Envía,Deportes,17.38,539178,36356
+ENV-1093,2026-05-09,2026-05-12,2026-05-14,Cali,Pacífica,Inter Rapidísimo,Hogar,21.9,2047348,39216
+ENV-1094,2026-05-16,2026-05-20,2026-05-22,Bogotá,Andina,Servientrega,Electrodomésticos,16.09,2373648,34439
+ENV-1095,2026-03-04,2026-03-09,2026-03-11,Pereira,Eje Cafetero,Envía,Deportes,19.15,1824685,36480
+ENV-1096,2026-05-19,2026-05-21,2026-05-25,Cartagena,Caribe,Envía,Moda,4.42,1942501,23804
+ENV-1097,2026-03-22,2026-03-24,2026-03-28,Cali,Pacífica,Inter Rapidísimo,Hogar,11.81,605315,27713
+ENV-1098,2026-05-16,2026-05-20,2026-05-19,Armenia,Eje Cafetero,Inter Rapidísimo,Hogar,0.73,2316073,13657
+ENV-1099,2026-06-12,2026-06-17,2026-06-21,Medellín,Andina,Envía,Electrodomésticos,6.54,1980135,22348
+ENV-1100,2026-06-12,2026-06-14,2026-06-14,Barranquilla,Caribe,Servientrega,Tecnología,18.3,718218,43956
+ENV-1101,2026-02-02,2026-02-07,2026-02-07,Bucaramanga,Andina,Envía,Moda,24.8,648291,45260
+ENV-1102,2026-05-03,2026-05-07,2026-05-11,Bogotá,Andina,Inter Rapidísimo,Electrodomésticos,2.93,752755,14740
+ENV-1103,2026-01-05,2026-01-07,2026-01-08,Bucaramanga,Andina,Servientrega,Moda,10.34,2458608,30699
+ENV-1104,2026-02-10,2026-02-15,2026-02-15,Pereira,Eje Cafetero,Inter Rapidísimo,Tecnología,20.1,1424390,35739
+ENV-1105,2026-01-28,2026-01-30,2026-02-03,Medellín,Andina,Servientrega,Tecnología,5.5,1079262,23210
+ENV-1106,2026-05-15,2026-05-19,2026-05-21,Bucaramanga,Andina,Coordinadora,Electrodomésticos,14.1,2224431,34041
+ENV-1107,2026-03-13,2026-03-18,2026-03-18,Bogotá,Andina,Inter Rapidísimo,Tecnología,18.46,60434,32444
+ENV-1108,2026-01-12,2026-01-14,2026-01-14,Medellín,Andina,Inter Rapidísimo,Deportes,15.59,764407,31548
+ENV-1109,2026-06-11,2026-06-15,2026-06-15,Bucaramanga,Andina,Envía,Hogar,5.11,382913,21632
+ENV-1110,2026-02-02,2026-02-04,2026-02-04,Barranquilla,Caribe,Inter Rapidísimo,Electrodomésticos,9.21,2141952,27599
+ENV-1111,2026-02-17,2026-02-19,2026-02-19,Cartagena,Caribe,Inter Rapidísimo,Moda,19.7,373821,40033
+ENV-1112,2026-05-31,2026-06-03,2026-06-07,Medellín,Andina,Coordinadora,Deportes,14.08,2225707,32966
+ENV-1113,2026-03-03,2026-03-06,2026-03-08,Cartagena,Caribe,Inter Rapidísimo,Electrodomésticos,0.63,1746243,18293
+ENV-1114,2026-02-06,2026-02-10,2026-02-12,Armenia,Eje Cafetero,Coordinadora,Tecnología,19.14,1857375,38291
+ENV-1115,2026-04-09,2026-04-12,2026-04-11,Medellín,Andina,Coordinadora,Tecnología,1.37,2318958,16951
+ENV-1116,2026-06-21,2026-06-25,2026-06-27,Barranquilla,Caribe,Coordinadora,Tecnología,18.77,1044430,42550
+ENV-1117,2026-04-14,2026-04-17,2026-04-19,Cartagena,Caribe,Coordinadora,Tecnología,5.46,113803,26305
+ENV-1118,2026-02-04,2026-02-06,2026-02-06,Cali,Pacífica,Servientrega,Moda,23.97,1971711,48140
+ENV-1119,2026-04-11,2026-04-15,2026-04-17,Bogotá,Andina,Envía,Deportes,9.51,852744,23412
+ENV-1120,2026-06-24,2026-06-28,2026-06-27,Cali,Pacífica,Servientrega,Hogar,8.51,793736,27733
+ENV-1121,2026-05-11,2026-05-13,2026-05-13,Bucaramanga,Andina,Inter Rapidísimo,Moda,4.15,1571318,19456
+ENV-1122,2026-01-01,2026-01-05,2026-01-09,Barranquilla,Caribe,Servientrega,Moda,7.99,744539,30347
+ENV-1123,2026-01-05,2026-01-09,2026-01-09,Cali,Pacífica,Servientrega,Hogar,21.98,290404,45514
+ENV-1124,2026-05-22,2026-05-25,2026-05-25,Medellín,Andina,Inter Rapidísimo,Hogar,24.91,1396099,42172
+ENV-1125,2026-04-13,2026-04-17,2026-04-17,Bucaramanga,Andina,Inter Rapidísimo,Tecnología,9.52,62297,25578
+ENV-1126,2026-01-27,2026-02-01,2026-02-02,Bucaramanga,Andina,Inter Rapidísimo,Moda,11.49,833443,27824
+ENV-1127,2026-05-17,2026-05-19,2026-05-19,Cali,Pacífica,Servientrega,Electrodomésticos,18.19,613302,40511
+ENV-1128,2026-01-15,2026-01-18,2026-01-19,Armenia,Eje Cafetero,Servientrega,Hogar,22.21,1861030,44167
+ENV-1129,2026-03-31,2026-04-03,2026-04-05,Cali,Pacífica,Inter Rapidísimo,Hogar,15.03,1974341,31384
+ENV-1130,2026-02-11,2026-02-16,2026-02-16,Armenia,Eje Cafetero,Envía,Deportes,10.09,1272146,25608
+ENV-1131,2026-05-04,2026-05-06,2026-05-08,Barranquilla,Caribe,Envía,Electrodomésticos,10.61,1603309,30732
+ENV-1132,2026-06-28,2026-06-30,2026-06-30,Bogotá,Andina,Coordinadora,Electrodomésticos,17.54,2019847,34700
+ENV-1133,2026-03-04,2026-03-07,2026-03-07,Cali,Pacífica,Inter Rapidísimo,Hogar,0.58,1378572,14911
+ENV-1134,2026-04-06,2026-04-10,2026-04-10,Pereira,Eje Cafetero,Coordinadora,Tecnología,15.68,1487721,33932
+ENV-1135,2026-02-21,2026-02-24,2026-02-23,Armenia,Eje Cafetero,Envía,Deportes,9.21,556603,24552
+ENV-1136,2026-04-06,2026-04-08,2026-04-08,Cali,Pacífica,Coordinadora,Electrodomésticos,19.96,660863,40900
+ENV-1137,2026-05-12,2026-05-17,2026-05-16,Cartagena,Caribe,Inter Rapidísimo,Hogar,2.78,552365,20744
+ENV-1138,2026-05-31,2026-06-03,2026-06-03,Medellín,Andina,Inter Rapidísimo,Electrodomésticos,14.91,1623608,30772
+ENV-1139,2026-05-23,2026-05-25,2026-05-29,Pereira,Eje Cafetero,Inter Rapidísimo,Deportes,12.28,1529209,26824
+ENV-1140,2026-06-20,2026-06-23,2026-06-22,Pereira,Eje Cafetero,Servientrega,Deportes,16.24,1067788,36287
+ENV-1141,2026-01-29,2026-02-02,2026-02-02,Armenia,Eje Cafetero,Coordinadora,Moda,2.09,873791,16808
+ENV-1142,2026-02-05,2026-02-08,2026-02-10,Cartagena,Caribe,Envía,Hogar,14.71,690194,36152
+ENV-1143,2026-01-13,2026-01-16,2026-01-18,Cartagena,Caribe,Envía,Deportes,14.26,246260,35612
+ENV-1144,2026-06-09,2026-06-11,2026-06-12,Bucaramanga,Andina,Envía,Moda,14.24,1838795,32588
+ENV-1145,2026-03-12,2026-03-14,2026-03-16,Armenia,Eje Cafetero,Servientrega,Moda,15.29,1296775,35033
+ENV-1146,2026-03-27,2026-03-29,2026-03-29,Bogotá,Andina,Servientrega,Electrodomésticos,17.07,421794,35732
+ENV-1147,2026-01-28,2026-01-31,2026-02-04,Medellín,Andina,Inter Rapidísimo,Electrodomésticos,20.22,1566466,36826
+ENV-1148,2026-03-07,2026-03-11,2026-03-11,Barranquilla,Caribe,Envía,Moda,7.11,2257750,26532
+ENV-1149,2026-06-19,2026-06-24,2026-06-25,Pereira,Eje Cafetero,Servientrega,Electrodomésticos,20.71,2392252,42187
+ENV-1150,2026-02-14,2026-02-19,2026-02-19,Barranquilla,Caribe,Inter Rapidísimo,Deportes,12.71,827877,31589
+ENV-1151,2026-03-03,2026-03-05,2026-03-05,Cali,Pacífica,Envía,Tecnología,2.39,753521,17868
+ENV-1152,2026-05-14,2026-05-16,2026-05-15,Cali,Pacífica,Coordinadora,Deportes,1.93,2275393,18182
+ENV-1153,2026-01-28,2026-01-31,2026-02-02,Barranquilla,Caribe,Inter Rapidísimo,Moda,8.69,1246700,27007
+ENV-1154,2026-01-28,2026-02-02,2026-02-02,Cali,Pacífica,Servientrega,Moda,19.73,2150188,42544
+ENV-1155,2026-04-18,2026-04-20,2026-04-20,Bogotá,Andina,Servientrega,Deportes,17.84,1649642,36749
+ENV-1156,2026-02-13,2026-02-17,2026-02-18,Cartagena,Caribe,Inter Rapidísimo,Electrodomésticos,19.82,1779339,40170
+ENV-1157,2026-03-25,2026-03-29,2026-04-02,Cali,Pacífica,Inter Rapidísimo,Electrodomésticos,13.17,2344899,29264
+ENV-1158,2026-01-30,2026-02-01,2026-02-01,Bucaramanga,Andina,Servientrega,Moda,11.28,2017424,31940
+ENV-1159,2026-03-16,2026-03-18,2026-03-18,Cali,Pacífica,Coordinadora,Hogar,4.11,1381092,20929
+ENV-1160,2026-05-08,2026-05-13,2026-05-13,Medellín,Andina,Envía,Electrodomésticos,8.54,1417236,24748
+ENV-1161,2026-04-02,2026-04-07,2026-04-08,Bogotá,Andina,Coordinadora,Deportes,11.13,1900546,26624
+ENV-1162,2026-05-09,2026-05-12,2026-05-12,Medellín,Andina,Inter Rapidísimo,Electrodomésticos,2.67,895350,16819
+ENV-1163,2026-05-01,2026-05-06,2026-05-06,Medellín,Andina,Coordinadora,Deportes,5.9,977477,22659
+ENV-1164,2026-01-27,2026-01-31,2026-01-30,Bucaramanga,Andina,Servientrega,Moda,15.16,212647,37061
+ENV-1165,2026-05-01,2026-05-05,2026-05-09,Bogotá,Andina,Inter Rapidísimo,Electrodomésticos,18.52,2378679,32513
+ENV-1166,2026-04-26,2026-04-28,2026-04-29,Bogotá,Andina,Envía,Deportes,24.96,480477,41952
+ENV-1167,2026-01-03,2026-01-08,2026-01-07,Armenia,Eje Cafetero,Servientrega,Moda,23.36,1728523,45685
+ENV-1168,2026-04-13,2026-04-16,2026-04-15,Bogotá,Andina,Servientrega,Hogar,16.24,1502640,34637
+ENV-1169,2026-06-04,2026-06-08,2026-06-07,Bogotá,Andina,Envía,Deportes,10.82,47352,24984
+ENV-1170,2026-05-17,2026-05-21,2026-05-21,Bogotá,Andina,Envía,Hogar,16.09,178004,31308
+ENV-1171,2026-03-03,2026-03-06,2026-03-10,Bucaramanga,Andina,Coordinadora,Hogar,19.75,1626420,41160
+ENV-1172,2026-06-14,2026-06-17,2026-06-19,Cali,Pacífica,Inter Rapidísimo,Tecnología,3.4,831261,18126
+ENV-1173,2026-02-20,2026-02-24,2026-02-28,Armenia,Eje Cafetero,Envía,Electrodomésticos,10.54,95098,26148
+ENV-1174,2026-06-21,2026-06-25,2026-06-25,Medellín,Andina,Envía,Deportes,21.08,2389351,39796
+ENV-1175,2026-06-01,2026-06-04,2026-06-06,Bogotá,Andina,Inter Rapidísimo,Hogar,9.9,171060,22686
+ENV-1176,2026-02-28,2026-03-04,2026-03-08,Pereira,Eje Cafetero,Envía,Tecnología,14.51,1281530,30912
+ENV-1177,2026-04-28,2026-04-30,2026-04-29,Cali,Pacífica,Envía,Moda,14.9,1819329,32880
+ENV-1178,2026-06-09,2026-06-11,2026-06-12,Cali,Pacífica,Coordinadora,Deportes,5.02,175544,22075
+ENV-1179,2026-04-06,2026-04-09,2026-04-11,Medellín,Andina,Servientrega,Hogar,9.37,438574,28318
+ENV-1180,2026-06-29,2026-07-04,2026-07-04,Bucaramanga,Andina,Servientrega,Electrodomésticos,8.7,916808,28534
+ENV-1181,2026-04-23,2026-04-26,2026-04-26,Barranquilla,Caribe,Servientrega,Tecnología,1.14,1717795,21305
+ENV-1182,2026-03-03,2026-03-06,2026-03-06,Barranquilla,Caribe,Servientrega,Hogar,1.09,2299103,21239
+ENV-1183,2026-02-21,2026-02-26,2026-02-28,Cali,Pacífica,Envía,Electrodomésticos,20.88,607060,40056
+ENV-1184,2026-01-12,2026-01-17,2026-01-18,Cartagena,Caribe,Inter Rapidísimo,Hogar,7.19,1152054,25772
+ENV-1185,2026-02-08,2026-02-13,2026-02-13,Cartagena,Caribe,Inter Rapidísimo,Deportes,13.19,1551145,32612
+ENV-1186,2026-05-10,2026-05-12,2026-05-11,Medellín,Andina,Coordinadora,Deportes,7.82,1237931,25078
+ENV-1187,2026-05-11,2026-05-15,2026-05-15,Barranquilla,Caribe,Coordinadora,Deportes,23.55,1812858,48573
+ENV-1188,2026-04-23,2026-04-25,2026-04-25,Cali,Pacífica,Envía,Tecnología,6.85,739780,23220
+ENV-1189,2026-04-11,2026-04-15,2026-04-15,Bucaramanga,Andina,Inter Rapidísimo,Deportes,11.03,916522,27299
+ENV-1190,2026-04-23,2026-04-25,2026-04-25,Barranquilla,Caribe,Inter Rapidísimo,Electrodomésticos,21.88,1900227,42043
+ENV-1191,2026-03-22,2026-03-26,2026-03-25,Cali,Pacífica,Servientrega,Hogar,21.13,1587247,44392
+ENV-1192,2026-04-23,2026-04-25,2026-04-27,Cali,Pacífica,Envía,Moda,5.06,222912,21072
+ENV-1193,2026-01-02,2026-01-07,2026-01-07,Bogotá,Andina,Envía,Electrodomésticos,20.16,2317919,36192
+ENV-1194,2026-05-10,2026-05-13,2026-05-14,Bucaramanga,Andina,Servientrega,Electrodomésticos,11.73,2378433,32534
+ENV-1195,2026-02-23,2026-02-25,2026-02-25,Bogotá,Andina,Envía,Deportes,12.33,2226906,26796
+ENV-1196,2026-03-28,2026-04-01,2026-03-31,Medellín,Andina,Envía,Tecnología,3.77,647276,19024
+ENV-1197,2026-05-09,2026-05-14,2026-05-15,Bogotá,Andina,Coordinadora,Hogar,2.47,1545134,15712
+ENV-1198,2026-05-27,2026-05-29,2026-05-31,Pereira,Eje Cafetero,Inter Rapidísimo,Tecnología,18.33,2292175,33721
+ENV-1199,2026-05-06,2026-05-08,2026-05-08,Bogotá,Andina,Envía,Hogar,12.66,1750243,27192
+ENV-1200,2026-05-10,2026-05-15,2026-05-17,Pereira,Eje Cafetero,Coordinadora,Hogar,11.2,125388,28287
+ENV-1201,2026-02-22,2026-02-24,2026-02-24,Barranquilla,Caribe,Inter Rapidísimo,Tecnología,18.37,284779,38042
+ENV-1202,2026-06-21,2026-06-24,2026-06-25,Cartagena,Caribe,Servientrega,Electrodomésticos,19.26,949850,45773
+ENV-1203,2026-06-09,2026-06-11,2026-06-12,Armenia,Eje Cafetero,Coordinadora,Hogar,4.39,2348998,19706
+ENV-1204,2026-06-09,2026-06-12,2026-06-13,Armenia,Eje Cafetero,Coordinadora,Tecnología,15.45,739335,33642
+ENV-1205,2026-03-09,2026-03-12,2026-03-12,Cali,Pacífica,Inter Rapidísimo,Hogar,3.82,1080354,18605
+ENV-1206,2026-05-03,2026-05-08,2026-05-08,Armenia,Eje Cafetero,Servientrega,Moda,18.91,1225788,39811
+ENV-1207,2026-05-25,2026-05-27,2026-05-29,Pereira,Eje Cafetero,Coordinadora,Electrodomésticos,16.6,2139945,35091
+ENV-1208,2026-02-07,2026-02-12,2026-02-12,Bucaramanga,Andina,Envía,Deportes,23.94,2035922,44228
+ENV-1209,2026-01-24,2026-01-26,2026-01-28,Bogotá,Andina,Envía,Hogar,2.19,833140,14628
+ENV-1210,2026-03-10,2026-03-12,2026-03-12,Pereira,Eje Cafetero,Envía,Moda,1.9,2014710,15780
+ENV-1211,2026-04-26,2026-04-30,2026-04-29,Bucaramanga,Andina,Servientrega,Deportes,7.41,2066770,26831
+ENV-1212,2026-04-08,2026-04-10,2026-04-11,Cartagena,Caribe,Coordinadora,Deportes,6.91,2168238,28132
+ENV-1213,2026-05-19,2026-05-24,2026-05-24,Armenia,Eje Cafetero,Envía,Hogar,6.55,576972,21360
+ENV-1214,2026-05-24,2026-05-27,2026-05-26,Cartagena,Caribe,Servientrega,Tecnología,22.7,1184664,50314
+ENV-1215,2026-04-07,2026-04-09,2026-04-09,Armenia,Eje Cafetero,Envía,Hogar,6.61,439423,21432
+ENV-1216,2026-05-04,2026-05-08,2026-05-12,Bogotá,Andina,Inter Rapidísimo,Moda,7.16,1663963,19562
+ENV-1217,2026-03-11,2026-03-16,2026-03-18,Medellín,Andina,Coordinadora,Deportes,19.11,635381,39304
+ENV-1218,2026-04-03,2026-04-05,2026-04-05,Bogotá,Andina,Coordinadora,Hogar,11.52,1254337,27115
+ENV-1219,2026-01-03,2026-01-08,2026-01-09,Barranquilla,Caribe,Servientrega,Tecnología,19.53,1584600,45580
+ENV-1220,2026-05-28,2026-06-01,2026-06-03,Pereira,Eje Cafetero,Servientrega,Hogar,2.1,934497,17622
+ENV-1221,2026-06-13,2026-06-17,2026-06-16,Cali,Pacífica,Coordinadora,Electrodomésticos,12.45,2272503,31437
+ENV-1222,2026-05-27,2026-06-01,2026-06-05,Medellín,Andina,Envía,Tecnología,1.32,83635,16084
+ENV-1223,2026-03-31,2026-04-02,2026-04-06,Bogotá,Andina,Envía,Moda,2.04,1188647,14448
+ENV-1224,2026-05-27,2026-05-30,2026-06-03,Bucaramanga,Andina,Inter Rapidísimo,Deportes,22.71,1461953,40614
+ENV-1225,2026-05-28,2026-06-01,2026-05-31,Medellín,Andina,Envía,Hogar,3.91,935083,19192
+ENV-1226,2026-04-06,2026-04-08,2026-04-07,Pereira,Eje Cafetero,Servientrega,Tecnología,13.54,466280,32723
+ENV-1227,2026-02-21,2026-02-23,2026-02-22,Armenia,Eje Cafetero,Servientrega,Electrodomésticos,10.57,954245,28802
+ENV-1228,2026-06-10,2026-06-13,2026-06-12,Medellín,Andina,Envía,Tecnología,9.01,386207,25312
+ENV-1229,2026-06-17,2026-06-21,2026-06-25,Armenia,Eje Cafetero,Servientrega,Electrodomésticos,22.55,1275746,44616
+ENV-1230,2026-05-08,2026-05-12,2026-05-16,Pereira,Eje Cafetero,Coordinadora,Moda,1.03,2335378,15473
+ENV-1231,2026-02-08,2026-02-10,2026-02-10,Bogotá,Andina,Coordinadora,Deportes,16.76,637632,33718
+ENV-1232,2026-03-23,2026-03-25,2026-03-27,Pereira,Eje Cafetero,Envía,Moda,24.1,605881,42420
+ENV-1233,2026-04-14,2026-04-17,2026-04-18,Medellín,Andina,Coordinadora,Hogar,14.22,605592,33142
+ENV-1234,2026-05-09,2026-05-12,2026-05-12,Bucaramanga,Andina,Coordinadora,Tecnología,23.45,1517178,45822
+ENV-1235,2026-01-11,2026-01-15,2026-01-19,Cartagena,Caribe,Inter Rapidísimo,Electrodomésticos,1.78,1207189,19604
+ENV-1236,2026-06-27,2026-07-02,2026-07-02,Medellín,Andina,Inter Rapidísimo,Electrodomésticos,10.76,1581081,26041
+ENV-1237,2026-05-31,2026-06-04,2026-06-06,Pereira,Eje Cafetero,Coordinadora,Tecnología,6.87,459299,22831
+ENV-1238,2026-06-08,2026-06-10,2026-06-12,Cartagena,Caribe,Envía,Tecnología,18.41,1636218,40592
+ENV-1239,2026-02-11,2026-02-15,2026-02-15,Pereira,Eje Cafetero,Inter Rapidísimo,Hogar,24.54,2426486,40801
+ENV-1240,2026-04-09,2026-04-14,2026-04-18,Bucaramanga,Andina,Servientrega,Moda,6.78,1276619,26000
+ENV-1241,2026-01-07,2026-01-10,2026-01-10,Pereira,Eje Cafetero,Servientrega,Electrodomésticos,16.53,1244151,36670
+ENV-1242,2026-05-24,2026-05-29,2026-05-29,Bogotá,Andina,Servientrega,Hogar,5.35,170438,20262
+ENV-1243,2026-03-31,2026-04-05,2026-04-05,Cali,Pacífica,Envía,Moda,14.35,1962043,32220
+ENV-1244,2026-04-22,2026-04-27,2026-05-01,Armenia,Eje Cafetero,Coordinadora,Hogar,11.87,1067892,29131
+ENV-1245,2026-03-01,2026-03-04,2026-03-08,Armenia,Eje Cafetero,Servientrega,Electrodomésticos,24.31,2406680,46939
+ENV-1246,2026-04-23,2026-04-28,2026-04-29,Medellín,Andina,Envía,Tecnología,15.41,1286968,32992
+ENV-1247,2026-01-02,2026-01-07,2026-01-06,Cali,Pacífica,Inter Rapidísimo,Tecnología,9.06,2244391,24578
+ENV-1248,2026-05-09,2026-05-14,2026-05-14,Pereira,Eje Cafetero,Coordinadora,Moda,3.3,680719,18333
+ENV-1249,2026-02-17,2026-02-19,2026-02-21,Bucaramanga,Andina,Inter Rapidísimo,Deportes,4.21,1658374,19524
+ENV-1250,2026-05-20,2026-05-25,2026-05-29,Medellín,Andina,Envía,Moda,6.02,853258,21724
+ENV-1251,2026-02-06,2026-02-09,2026-02-09,Pereira,Eje Cafetero,Servientrega,Deportes,6.65,375170,23628
+ENV-1252,2026-06-09,2026-06-14,2026-06-14,Cartagena,Caribe,Servientrega,Hogar,21.34,2263820,48519
+ENV-1253,2026-01-09,2026-01-14,2026-01-15,Barranquilla,Caribe,Envía,Hogar,14.25,226948,35100
+ENV-1254,2026-04-09,2026-04-12,2026-04-14,Pereira,Eje Cafetero,Servientrega,Electrodomésticos,13.32,2456215,32432
+ENV-1255,2026-05-27,2026-06-01,2026-05-31,Cali,Pacífica,Coordinadora,Deportes,3.31,1251751,19921
+ENV-1256,2026-02-17,2026-02-20,2026-02-19,Medellín,Andina,Envía,Electrodomésticos,21.57,2392029,40384
+ENV-1257,2026-05-11,2026-05-16,2026-05-17,Cali,Pacífica,Inter Rapidísimo,Tecnología,18.21,998692,35009
+ENV-1258,2026-05-28,2026-05-31,2026-06-01,Medellín,Andina,Envía,Deportes,2.16,1230493,17092
+ENV-1259,2026-06-01,2026-06-06,2026-06-06,Pereira,Eje Cafetero,Coordinadora,Moda,17.84,262770,36653
+ENV-1260,2026-02-23,2026-02-28,2026-03-04,Bogotá,Andina,Coordinadora,Tecnología,13.82,687613,30013
+ENV-1261,2026-04-30,2026-05-02,2026-05-01,Cartagena,Caribe,Envía,Tecnología,2.5,2482245,21500
+ENV-1262,2026-06-10,2026-06-12,2026-06-14,Pereira,Eje Cafetero,Envía,Moda,11.73,1406871,27576
+ENV-1263,2026-06-01,2026-06-06,2026-06-06,Armenia,Eje Cafetero,Servientrega,Tecnología,12.38,2028691,31192
+ENV-1264,2026-04-26,2026-05-01,2026-05-03,Cali,Pacífica,Coordinadora,Deportes,4.56,1760880,21496
+ENV-1265,2026-03-16,2026-03-20,2026-03-20,Barranquilla,Caribe,Envía,Electrodomésticos,23.67,1932895,46404
+ENV-1266,2026-04-23,2026-04-26,2026-04-26,Barranquilla,Caribe,Envía,Tecnología,21.32,1152229,43584
+ENV-1267,2026-06-13,2026-06-17,2026-06-18,Bucaramanga,Andina,Coordinadora,Deportes,16.89,1835008,37556
+ENV-1268,2026-06-15,2026-06-17,2026-06-17,Medellín,Andina,Envía,Hogar,11.83,1871525,28696
+ENV-1269,2026-04-14,2026-04-16,2026-04-16,Cali,Pacífica,Servientrega,Deportes,10.59,363766,30479
+ENV-1270,2026-03-25,2026-03-27,2026-03-26,Bucaramanga,Andina,Coordinadora,Electrodomésticos,16.45,1383530,37002
+ENV-1271,2026-04-22,2026-04-24,2026-04-26,Cali,Pacífica,Servientrega,Deportes,13.86,2002233,34795
+ENV-1272,2026-04-09,2026-04-14,2026-04-16,Armenia,Eje Cafetero,Servientrega,Moda,2.03,317647,17530
+ENV-1273,2026-06-02,2026-06-04,2026-06-05,Medellín,Andina,Servientrega,Electrodomésticos,13.06,2226913,33189
+ENV-1274,2026-04-03,2026-04-08,2026-04-12,Pereira,Eje Cafetero,Servientrega,Hogar,20.26,1523768,41593
+ENV-1275,2026-05-26,2026-05-31,2026-06-04,Pereira,Eje Cafetero,Coordinadora,Moda,11.75,1610213,28980
+ENV-1276,2026-05-08,2026-05-10,2026-05-10,Barranquilla,Caribe,Servientrega,Deportes,1.77,975370,22136
+ENV-1277,2026-04-20,2026-04-22,2026-04-23,Pereira,Eje Cafetero,Servientrega,Electrodomésticos,19.76,2470920,40933
+ENV-1278,2026-03-23,2026-03-26,2026-03-26,Pereira,Eje Cafetero,Envía,Hogar,5.43,733152,20016
+ENV-1279,2026-02-23,2026-02-27,2026-03-03,Armenia,Eje Cafetero,Coordinadora,Moda,6.84,447980,22793
+ENV-1280,2026-06-12,2026-06-14,2026-06-15,Bogotá,Andina,Coordinadora,Hogar,4.54,1083336,18320
+ENV-1281,2026-06-18,2026-06-21,2026-06-22,Barranquilla,Caribe,Inter Rapidísimo,Deportes,8.59,1213932,26893
+ENV-1282,2026-06-10,2026-06-13,2026-06-14,Bucaramanga,Andina,Coordinadora,Hogar,19.04,2184879,40265
+ENV-1283,2026-03-09,2026-03-13,2026-03-17,Cartagena,Caribe,Coordinadora,Tecnología,13.22,2482767,36082
+ENV-1284,2026-02-02,2026-02-07,2026-02-07,Bogotá,Andina,Inter Rapidísimo,Moda,5.52,1625932,17693
+ENV-1285,2026-05-22,2026-05-24,2026-05-24,Bucaramanga,Andina,Coordinadora,Hogar,22.01,1494087,44008
+ENV-1286,2026-01-21,2026-01-25,2026-01-26,Medellín,Andina,Coordinadora,Deportes,22.05,2153542,43008
+ENV-1287,2026-02-17,2026-02-19,2026-02-19,Bogotá,Andina,Coordinadora,Deportes,21.83,982635,40106
+ENV-1288,2026-05-28,2026-05-31,2026-05-31,Armenia,Eje Cafetero,Coordinadora,Hogar,6.35,1431689,22176
+ENV-1289,2026-05-08,2026-05-11,2026-05-15,Bucaramanga,Andina,Inter Rapidísimo,Deportes,11.56,1432784,27903
+ENV-1290,2026-05-16,2026-05-21,2026-05-21,Medellín,Andina,Coordinadora,Electrodomésticos,24.63,2163433,46259
+ENV-1291,2026-05-15,2026-05-18,2026-05-18,Barranquilla,Caribe,Coordinadora,Electrodomésticos,19.41,2196341,43357
+ENV-1292,2026-05-25,2026-05-28,2026-05-28,Cartagena,Caribe,Inter Rapidísimo,Electrodomésticos,1.17,307093,18909
+ENV-1293,2026-05-08,2026-05-12,2026-05-12,Medellín,Andina,Envía,Tecnología,2.1,1404231,17020
+ENV-1294,2026-02-02,2026-02-04,2026-02-04,Pereira,Eje Cafetero,Servientrega,Hogar,11.87,407462,30518
+ENV-1295,2026-06-25,2026-06-27,2026-06-27,Cali,Pacífica,Envía,Tecnología,22.78,2077714,42336
+ENV-1296,2026-04-25,2026-04-29,2026-04-29,Medellín,Andina,Inter Rapidísimo,Deportes,13.7,851242,29393
+ENV-1297,2026-04-29,2026-05-04,2026-05-05,Medellín,Andina,Servientrega,Tecnología,12.7,1342991,32714
+ENV-1298,2026-01-22,2026-01-24,2026-01-24,Cartagena,Caribe,Inter Rapidísimo,Deportes,3.08,1135445,21086
+ENV-1299,2026-06-07,2026-06-10,2026-06-10,Cali,Pacífica,Inter Rapidísimo,Deportes,16.59,1859188,33163
+ENV-1300,2026-02-07,2026-02-09,2026-02-11,Pereira,Eje Cafetero,Coordinadora,Moda,20.64,2152359,40181
+ENV-1301,2026-04-19,2026-04-22,2026-04-22,Bucaramanga,Andina,Servientrega,Electrodomésticos,9.82,263401,30012
+ENV-1302,2026-02-20,2026-02-25,2026-02-27,Bucaramanga,Andina,Coordinadora,Deportes,19.5,1030132,40845
+ENV-1303,2026-01-08,2026-01-12,2026-01-14,Medellín,Andina,Servientrega,Moda,24.13,204292,47802
+ENV-1304,2026-01-27,2026-01-29,2026-02-02,Armenia,Eje Cafetero,Inter Rapidísimo,Electrodomésticos,5.49,1570842,19084
+ENV-1305,2026-01-27,2026-01-31,2026-02-04,Armenia,Eje Cafetero,Inter Rapidísimo,Deportes,13.32,541762,28010
+ENV-1306,2026-01-21,2026-01-23,2026-01-23,Cali,Pacífica,Envía,Deportes,7.53,508937,24036
+ENV-1307,2026-01-30,2026-02-02,2026-02-04,Cali,Pacífica,Servientrega,Tecnología,19.92,1237097,42794
+ENV-1308,2026-04-07,2026-04-11,2026-04-11,Pereira,Eje Cafetero,Coordinadora,Tecnología,14.65,2494129,32634
+ENV-1309,2026-01-28,2026-01-30,2026-01-30,Cartagena,Caribe,Envía,Electrodomésticos,16.05,232771,37760
+ENV-1310,2026-04-21,2026-04-24,2026-04-24,Barranquilla,Caribe,Envía,Deportes,20.05,282199,42060
+ENV-1311,2026-03-02,2026-03-06,2026-03-07,Bucaramanga,Andina,Envía,Hogar,10.2,1854595,27740
+ENV-1312,2026-02-17,2026-02-21,2026-02-23,Cartagena,Caribe,Coordinadora,Tecnología,22.92,685473,48304
+ENV-1313,2026-05-27,2026-05-29,2026-05-29,Bogotá,Andina,Envía,Electrodomésticos,13.56,2319316,28272
+ENV-1314,2026-01-04,2026-01-06,2026-01-05,Bucaramanga,Andina,Coordinadora,Deportes,4.37,1628214,21781
+ENV-1315,2026-02-04,2026-02-06,2026-02-05,Cartagena,Caribe,Envía,Deportes,17.55,796518,39560
+ENV-1316,2026-02-18,2026-02-21,2026-02-25,Bucaramanga,Andina,Coordinadora,Hogar,19.93,558313,41387
+ENV-1317,2026-01-17,2026-01-19,2026-01-19,Barranquilla,Caribe,Inter Rapidísimo,Electrodomésticos,8.26,2290846,26516
+ENV-1318,2026-06-21,2026-06-25,2026-06-25,Bogotá,Andina,Inter Rapidísimo,Deportes,21.5,2266005,35910
+ENV-1319,2026-06-07,2026-06-11,2026-06-11,Armenia,Eje Cafetero,Inter Rapidísimo,Tecnología,22.7,2377214,38703
+ENV-1320,2026-02-15,2026-02-17,2026-02-17,Armenia,Eje Cafetero,Inter Rapidísimo,Hogar,7.28,2375229,21124
+ENV-1321,2026-04-27,2026-04-29,2026-04-29,Barranquilla,Caribe,Inter Rapidísimo,Electrodomésticos,24.6,932516,45144
+ENV-1322,2026-01-06,2026-01-11,2026-01-11,Pereira,Eje Cafetero,Envía,Hogar,3.95,1117358,18240
+ENV-1323,2026-04-09,2026-04-13,2026-04-14,Bogotá,Andina,Envía,Tecnología,5.45,1908462,18540
+ENV-1324,2026-05-04,2026-05-07,2026-05-08,Medellín,Andina,Envía,Electrodomésticos,5.01,1947912,20512
+ENV-1325,2026-02-06,2026-02-11,2026-02-15,Cartagena,Caribe,Coordinadora,Hogar,22.4,699224,47649
+ENV-1326,2026-01-24,2026-01-26,2026-01-26,Bogotá,Andina,Coordinadora,Moda,16.53,2295397,33428
+ENV-1327,2026-04-03,2026-04-05,2026-04-04,Pereira,Eje Cafetero,Coordinadora,Tecnología,4.23,2044284,19505
+ENV-1328,2026-02-15,2026-02-19,2026-02-19,Pereira,Eje Cafetero,Coordinadora,Tecnología,11.29,2046676,28400
+ENV-1329,2026-06-30,2026-07-02,2026-07-06,Barranquilla,Caribe,Inter Rapidísimo,Tecnología,15.57,1729532,34850
+ENV-1330,2026-04-05,2026-04-08,2026-04-08,Bucaramanga,Andina,Inter Rapidísimo,Moda,2.54,499418,17621
+ENV-1331,2026-04-09,2026-04-13,2026-04-12,Bogotá,Andina,Inter Rapidísimo,Moda,22.12,1576192,36617
+ENV-1332,2026-04-26,2026-04-28,2026-04-30,Cartagena,Caribe,Servientrega,Deportes,20.19,1517542,47001
+ENV-1333,2026-06-09,2026-06-13,2026-06-13,Bogotá,Andina,Envía,Hogar,12.88,323710,27456
+ENV-1334,2026-06-10,2026-06-12,2026-06-13,Cali,Pacífica,Coordinadora,Deportes,24.19,707550,46229
+ENV-1335,2026-03-08,2026-03-10,2026-03-12,Bucaramanga,Andina,Coordinadora,Hogar,10.74,607621,29807
+ENV-1336,2026-05-08,2026-05-10,2026-05-09,Cartagena,Caribe,Inter Rapidísimo,Moda,24.61,658859,45630
+ENV-1337,2026-01-18,2026-01-21,2026-01-23,Armenia,Eje Cafetero,Coordinadora,Moda,16.86,2135547,35419
+ENV-1338,2026-01-25,2026-01-28,2026-01-28,Cartagena,Caribe,Coordinadora,Deportes,16.05,1643099,39648
+ENV-1339,2026-02-23,2026-02-27,2026-03-03,Medellín,Andina,Envía,Electrodomésticos,4.57,45159,19984
+ENV-1340,2026-02-27,2026-03-01,2026-02-28,Barranquilla,Caribe,Inter Rapidísimo,Deportes,22.11,1256569,42305
+ENV-1341,2026-03-08,2026-03-10,2026-03-12,Medellín,Andina,Envía,Hogar,10.97,412003,27664
+ENV-1342,2026-04-14,2026-04-17,2026-04-18,Cartagena,Caribe,Servientrega,Deportes,4.47,1240885,26250
+ENV-1343,2026-06-23,2026-06-25,2026-06-26,Bucaramanga,Andina,Servientrega,Tecnología,0.81,1201083,18119
+ENV-1344,2026-01-24,2026-01-27,2026-01-27,Bogotá,Andina,Servientrega,Hogar,14.21,2019324,31957
+ENV-1345,2026-04-24,2026-04-26,2026-04-28,Armenia,Eje Cafetero,Inter Rapidísimo,Hogar,13.42,1108319,28124
+ENV-1346,2026-02-01,2026-02-05,2026-02-05,Bogotá,Andina,Coordinadora,Electrodomésticos,18.12,1324180,35431
+ENV-1347,2026-06-24,2026-06-26,2026-06-28,Bucaramanga,Andina,Inter Rapidísimo,Moda,22.31,381907,40158
+ENV-1348,2026-03-27,2026-03-29,2026-04-02,Cartagena,Caribe,Inter Rapidísimo,Hogar,2.45,1853286,20368
+ENV-1349,2026-05-31,2026-06-05,2026-06-04,Pereira,Eje Cafetero,Coordinadora,Moda,18.42,450453,37384
+ENV-1350,2026-05-07,2026-05-10,2026-05-09,Bogotá,Andina,Envía,Deportes,5.09,716009,18108
+ENV-1351,2026-06-04,2026-06-06,2026-06-10,Pereira,Eje Cafetero,Servientrega,Tecnología,21.53,213785,43270
+ENV-1352,2026-05-10,2026-05-12,2026-05-14,Bogotá,Andina,Envía,Electrodomésticos,20.57,2346687,36684
+ENV-1353,2026-01-17,2026-01-22,2026-01-26,Bogotá,Andina,Servientrega,Moda,13.75,224838,31350
+ENV-1354,2026-04-14,2026-04-19,2026-04-19,Armenia,Eje Cafetero,Inter Rapidísimo,Hogar,17.9,314160,33231
+ENV-1355,2026-06-10,2026-06-13,2026-06-17,Barranquilla,Caribe,Servientrega,Moda,8.2,486904,30624
+ENV-1356,2026-05-17,2026-05-22,2026-05-23,Barranquilla,Caribe,Inter Rapidísimo,Hogar,12.04,921110,30826
+ENV-1357,2026-02-12,2026-02-16,2026-02-20,Cali,Pacífica,Envía,Moda,20.63,943488,39756
+ENV-1358,2026-06-25,2026-06-30,2026-06-29,Medellín,Andina,Inter Rapidísimo,Hogar,11.75,623526,27170
+ENV-1359,2026-02-08,2026-02-12,2026-02-13,Bucaramanga,Andina,Envía,Deportes,9.27,2462904,26624
+ENV-1360,2026-06-19,2026-06-22,2026-06-21,Bucaramanga,Andina,Coordinadora,Hogar,12.61,1706945,32164
+ENV-1361,2026-01-26,2026-01-29,2026-01-29,Bucaramanga,Andina,Coordinadora,Hogar,20.79,882393,42470
+ENV-1362,2026-04-09,2026-04-12,2026-04-12,Cali,Pacífica,Coordinadora,Tecnología,8.71,985240,26725
+ENV-1363,2026-02-19,2026-02-22,2026-02-21,Barranquilla,Caribe,Inter Rapidísimo,Hogar,4.76,859422,22526
+ENV-1364,2026-06-02,2026-06-05,2026-06-06,Cartagena,Caribe,Coordinadora,Tecnología,17.94,1156127,42029
+ENV-1365,2026-06-01,2026-06-05,2026-06-05,Pereira,Eje Cafetero,Servientrega,Electrodomésticos,20.74,2069241,42227
+ENV-1366,2026-01-13,2026-01-17,2026-01-16,Armenia,Eje Cafetero,Envía,Tecnología,2.97,779983,17064
+ENV-1367,2026-03-01,2026-03-04,2026-03-04,Pereira,Eje Cafetero,Envía,Deportes,6.38,2308429,21156
+ENV-1368,2026-05-15,2026-05-20,2026-05-24,Cartagena,Caribe,Servientrega,Tecnología,3.98,125811,25604
+ENV-1369,2026-02-26,2026-02-28,2026-02-28,Armenia,Eje Cafetero,Inter Rapidísimo,Electrodomésticos,9.02,1004131,23108
+ENV-1370,2026-02-05,2026-02-08,2026-02-07,Cali,Pacífica,Inter Rapidísimo,Deportes,11.53,1461842,27394
+ENV-1371,2026-06-22,2026-06-27,2026-06-27,Cartagena,Caribe,Envía,Moda,18.85,2376256,41120
+ENV-1372,2026-01-20,2026-01-22,2026-01-22,Bucaramanga,Andina,Coordinadora,Moda,16.45,247346,37002
+ENV-1373,2026-03-06,2026-03-09,2026-03-11,Medellín,Andina,Inter Rapidísimo,Tecnología,15.71,2326608,31684
+ENV-1374,2026-01-08,2026-01-11,2026-01-11,Bogotá,Andina,Inter Rapidísimo,Tecnología,9.13,1492585,21808
+ENV-1375,2026-05-24,2026-05-28,2026-06-01,Pereira,Eje Cafetero,Servientrega,Electrodomésticos,21.12,2278795,42728
+ENV-1376,2026-05-22,2026-05-24,2026-05-24,Barranquilla,Caribe,Servientrega,Electrodomésticos,12.05,1207126,35706
+ENV-1377,2026-04-25,2026-04-27,2026-04-27,Barranquilla,Caribe,Coordinadora,Hogar,24.49,1005652,49757
+ENV-1378,2026-05-23,2026-05-28,2026-05-28,Cali,Pacífica,Inter Rapidísimo,Electrodomésticos,16.04,2233370,32536
+ENV-1379,2026-04-02,2026-04-06,2026-04-06,Armenia,Eje Cafetero,Inter Rapidísimo,Hogar,3.59,1593485,16918
+ENV-1380,2026-04-08,2026-04-12,2026-04-11,Barranquilla,Caribe,Servientrega,Deportes,17.07,1612343,42332
+ENV-1381,2026-03-07,2026-03-11,2026-03-11,Bucaramanga,Andina,Inter Rapidísimo,Tecnología,8.47,952211,24381
+ENV-1382,2026-02-01,2026-02-05,2026-02-05,Pereira,Eje Cafetero,Envía,Deportes,17.32,1485434,34284
+ENV-1383,2026-03-27,2026-03-29,2026-03-29,Cartagena,Caribe,Servientrega,Electrodomésticos,2.21,1858924,23267
+ENV-1384,2026-02-20,2026-02-22,2026-02-22,Bucaramanga,Andina,Coordinadora,Deportes,4.78,2174593,22298
+ENV-1385,2026-06-02,2026-06-05,2026-06-05,Cali,Pacífica,Servientrega,Deportes,21.47,1331614,44840
+ENV-1386,2026-03-04,2026-03-07,2026-03-09,Bucaramanga,Andina,Inter Rapidísimo,Deportes,6.07,800612,21645
+ENV-1387,2026-05-05,2026-05-09,2026-05-08,Cartagena,Caribe,Coordinadora,Electrodomésticos,21.01,2121475,45898
+ENV-1388,2026-05-30,2026-06-03,2026-06-07,Medellín,Andina,Servientrega,Deportes,7.34,2186912,25639
+ENV-1389,2026-02-27,2026-03-03,2026-03-03,Cali,Pacífica,Envía,Hogar,16.25,330622,34500
+ENV-1390,2026-02-27,2026-03-02,2026-03-04,Medellín,Andina,Envía,Electrodomésticos,17.51,2007889,35512
+ENV-1391,2026-03-27,2026-04-01,2026-04-02,Bogotá,Andina,Servientrega,Deportes,13.06,1951862,30439
+ENV-1392,2026-02-18,2026-02-23,2026-02-22,Medellín,Andina,Envía,Electrodomésticos,7.98,1441436,24076
+ENV-1393,2026-06-29,2026-07-02,2026-07-01,Bogotá,Andina,Envía,Moda,5.71,712540,18852
+ENV-1394,2026-06-19,2026-06-22,2026-06-23,Bogotá,Andina,Envía,Hogar,1.31,2240690,13572
+ENV-1395,2026-03-11,2026-03-14,2026-03-18,Medellín,Andina,Coordinadora,Deportes,7.95,1633236,25242
+ENV-1396,2026-01-15,2026-01-18,2026-01-18,Cali,Pacífica,Envía,Moda,16.5,861228,34800
+ENV-1397,2026-02-23,2026-02-26,2026-02-28,Armenia,Eje Cafetero,Envía,Moda,23.49,1020776,41688
+ENV-1398,2026-04-11,2026-04-14,2026-04-14,Cartagena,Caribe,Envía,Electrodomésticos,21.84,556511,44708
+ENV-1399,2026-01-08,2026-01-12,2026-01-12,Bucaramanga,Andina,Coordinadora,Moda,19.27,1314611,40555
+ENV-1400,2026-02-22,2026-02-26,2026-02-26,Bucaramanga,Andina,Servientrega,Hogar,19.82,1449355,43212
+ENV-1401,2026-03-01,2026-03-05,2026-03-06,Cartagena,Caribe,Inter Rapidísimo,Hogar,16.79,1728886,36716
+ENV-1402,2026-04-18,2026-04-22,2026-04-21,Pereira,Eje Cafetero,Envía,Tecnología,6.88,906789,21756
+ENV-1403,2026-01-05,2026-01-08,2026-01-12,Pereira,Eje Cafetero,Servientrega,Hogar,22.73,1820304,44854
+ENV-1404,2026-04-13,2026-04-18,2026-04-17,Bogotá,Andina,Envía,Moda,16.93,2410138,32316
+ENV-1405,2026-01-06,2026-01-08,2026-01-08,Bogotá,Andina,Coordinadora,Hogar,14.23,1946860,30530
+ENV-1406,2026-04-19,2026-04-22,2026-04-21,Cali,Pacífica,Servientrega,Electrodomésticos,3.22,1481457,20750
+ENV-1407,2026-04-26,2026-04-28,2026-04-27,Barranquilla,Caribe,Coordinadora,Tecnología,11.45,1401688,33327
+ENV-1408,2026-04-04,2026-04-09,2026-04-09,Medellín,Andina,Envía,Moda,11.78,2295229,28636
+ENV-1409,2026-02-16,2026-02-20,2026-02-22,Bogotá,Andina,Envía,Tecnología,21.68,1567534,38016
+ENV-1410,2026-04-09,2026-04-14,2026-04-16,Bucaramanga,Andina,Coordinadora,Moda,13.89,1767907,33776
+ENV-1411,2026-02-24,2026-02-27,2026-02-27,Cali,Pacífica,Inter Rapidísimo,Electrodomésticos,9.82,525808,25445
+ENV-1412,2026-06-17,2026-06-21,2026-06-25,Medellín,Andina,Coordinadora,Tecnología,24.43,1684778,46007
+ENV-1413,2026-02-21,2026-02-24,2026-02-25,Cali,Pacífica,Envía,Deportes,3.21,2377621,18852
+ENV-1414,2026-05-24,2026-05-28,2026-05-27,Medellín,Andina,Coordinadora,Moda,10.85,1216682,28896
+ENV-1415,2026-01-13,2026-01-15,2026-01-19,Medellín,Andina,Inter Rapidísimo,Deportes,1.53,2442638,15519
+ENV-1416,2026-04-24,2026-04-26,2026-04-25,Cartagena,Caribe,Coordinadora,Tecnología,18.63,2089940,42899
+ENV-1417,2026-05-04,2026-05-06,2026-05-07,Bogotá,Andina,Inter Rapidísimo,Deportes,22.99,2144409,37609
+ENV-1418,2026-04-16,2026-04-21,2026-04-23,Armenia,Eje Cafetero,Inter Rapidísimo,Deportes,7.36,1383084,21215
+ENV-1419,2026-06-07,2026-06-10,2026-06-14,Cali,Pacífica,Coordinadora,Tecnología,21.53,388567,42878
+ENV-1420,2026-05-27,2026-06-01,2026-06-01,Armenia,Eje Cafetero,Coordinadora,Electrodomésticos,7.66,336464,23827
+ENV-1421,2026-05-25,2026-05-27,2026-05-27,Cali,Pacífica,Servientrega,Deportes,22.81,590096,46609
+ENV-1422,2026-04-30,2026-05-03,2026-05-03,Cartagena,Caribe,Envía,Deportes,18.97,163581,41264
+ENV-1423,2026-03-04,2026-03-06,2026-03-08,Bucaramanga,Andina,Inter Rapidísimo,Electrodomésticos,20.22,1221503,37776
+ENV-1424,2026-01-19,2026-01-24,2026-01-26,Armenia,Eje Cafetero,Servientrega,Deportes,0.94,1128349,16091
+ENV-1425,2026-04-02,2026-04-07,2026-04-08,Bucaramanga,Andina,Coordinadora,Deportes,24.09,1514539,46628
+ENV-1426,2026-02-27,2026-03-04,2026-03-03,Pereira,Eje Cafetero,Envía,Deportes,18.3,383540,35460
+ENV-1427,2026-03-31,2026-04-02,2026-04-03,Bogotá,Andina,Servientrega,Hogar,7.97,546590,23720
+ENV-1428,2026-04-27,2026-04-30,2026-05-01,Bogotá,Andina,Inter Rapidísimo,Electrodomésticos,20.82,1463412,35135
+ENV-1429,2026-03-03,2026-03-06,2026-03-08,Barranquilla,Caribe,Servientrega,Deportes,7.4,1675369,29568
+ENV-1430,2026-01-23,2026-01-25,2026-01-25,Cartagena,Caribe,Inter Rapidísimo,Electrodomésticos,21.88,917328,42518
+ENV-1431,2026-05-07,2026-05-10,2026-05-10,Bucaramanga,Andina,Coordinadora,Moda,3.26,660175,20383
+ENV-1432,2026-05-17,2026-05-19,2026-05-18,Medellín,Andina,Envía,Moda,17.74,1215694,35788
+ENV-1433,2026-05-20,2026-05-23,2026-05-25,Cali,Pacífica,Envía,Deportes,13.75,1403097,31500
+ENV-1434,2026-05-09,2026-05-13,2026-05-13,Bogotá,Andina,Envía,Electrodomésticos,2.87,893923,15444
+ENV-1435,2026-02-27,2026-03-03,2026-03-07,Armenia,Eje Cafetero,Coordinadora,Electrodomésticos,6.43,1339315,22277
+ENV-1436,2026-05-02,2026-05-07,2026-05-07,Cali,Pacífica,Inter Rapidísimo,Electrodomésticos,0.8,1938291,15162
+ENV-1437,2026-01-01,2026-01-05,2026-01-05,Cali,Pacífica,Coordinadora,Hogar,11.98,2421219,30845
+ENV-1438,2026-02-03,2026-02-07,2026-02-09,Barranquilla,Caribe,Envía,Moda,7.88,1403311,27456
+ENV-1439,2026-04-06,2026-04-10,2026-04-10,Bucaramanga,Andina,Coordinadora,Electrodomésticos,15.16,1680125,35377
+ENV-1440,2026-05-06,2026-05-08,2026-05-07,Bogotá,Andina,Coordinadora,Electrodomésticos,7.78,361480,22403
+ENV-1441,2026-04-28,2026-05-02,2026-05-02,Cali,Pacífica,Coordinadora,Hogar,7.85,2478379,25641
+ENV-1442,2026-02-17,2026-02-21,2026-02-23,Bogotá,Andina,Inter Rapidísimo,Hogar,18.71,1678812,32729
+ENV-1443,2026-03-30,2026-04-04,2026-04-06,Medellín,Andina,Servientrega,Electrodomésticos,1.68,1334467,18168
+ENV-1444,2026-04-27,2026-05-01,2026-05-01,Barranquilla,Caribe,Servientrega,Tecnología,22.62,209074,49658
+ENV-1445,2026-05-09,2026-05-13,2026-05-17,Medellín,Andina,Coordinadora,Electrodomésticos,21.38,2084096,42164
+ENV-1446,2026-01-16,2026-01-19,2026-01-19,Bogotá,Andina,Servientrega,Electrodomésticos,16.86,333816,35455
+ENV-1447,2026-03-10,2026-03-15,2026-03-14,Pereira,Eje Cafetero,Servientrega,Hogar,15.03,835645,34690
+ENV-1448,2026-01-22,2026-01-27,2026-01-28,Armenia,Eje Cafetero,Coordinadora,Hogar,22.36,1062481,42349
+ENV-1449,2026-04-03,2026-04-08,2026-04-12,Bogotá,Andina,Coordinadora,Electrodomésticos,5.04,107507,18950
+ENV-1450,2026-03-17,2026-03-22,2026-03-26,Bucaramanga,Andina,Envía,Electrodomésticos,2.43,1150710,18416
+ENV-1451,2026-06-03,2026-06-08,2026-06-08,Cali,Pacífica,Servientrega,Electrodomésticos,6.37,2275324,24908
+ENV-1452,2026-05-24,2026-05-29,2026-05-29,Cali,Pacífica,Inter Rapidísimo,Hogar,19.97,2383377,37016
+ENV-1453,2026-06-28,2026-06-30,2026-06-30,Medellín,Andina,Coordinadora,Electrodomésticos,1.35,238069,16926
+ENV-1454,2026-03-27,2026-03-31,2026-03-31,Armenia,Eje Cafetero,Envía,Electrodomésticos,14.78,851564,31236
+ENV-1455,2026-01-29,2026-02-03,2026-02-05,Barranquilla,Caribe,Inter Rapidísimo,Deportes,24.89,1898207,45475
+ENV-1456,2026-03-10,2026-03-14,2026-03-14,Pereira,Eje Cafetero,Servientrega,Tecnología,21.46,1654473,43177
+ENV-1457,2026-02-16,2026-02-20,2026-02-20,Cartagena,Caribe,Envía,Moda,13.28,1756952,34436
+ENV-1458,2026-04-04,2026-04-06,2026-04-05,Armenia,Eje Cafetero,Coordinadora,Tecnología,2.06,1526571,16771
+ENV-1459,2026-05-24,2026-05-29,2026-06-02,Cali,Pacífica,Inter Rapidísimo,Deportes,20.87,2436177,38042
+ENV-1460,2026-06-25,2026-06-28,2026-07-02,Bucaramanga,Andina,Coordinadora,Moda,15.17,782954,35389
+ENV-1461,2026-03-26,2026-03-28,2026-03-28,Armenia,Eje Cafetero,Servientrega,Electrodomésticos,3.32,752173,19232
+ENV-1462,2026-02-08,2026-02-11,2026-02-11,Medellín,Andina,Inter Rapidísimo,Deportes,2.8,1784957,16967
+ENV-1463,2026-04-10,2026-04-14,2026-04-18,Medellín,Andina,Servientrega,Electrodomésticos,22.79,361275,46033
+ENV-1464,2026-02-02,2026-02-06,2026-02-07,Cartagena,Caribe,Servientrega,Hogar,16.9,724447,42658
+ENV-1465,2026-04-11,2026-04-13,2026-04-12,Bucaramanga,Andina,Envía,Deportes,20.82,1106404,40484
+ENV-1466,2026-01-23,2026-01-25,2026-01-24,Barranquilla,Caribe,Coordinadora,Hogar,22.03,1024114,46658
+ENV-1467,2026-01-10,2026-01-13,2026-01-17,Armenia,Eje Cafetero,Inter Rapidísimo,Deportes,14.51,2096259,29366
+ENV-1468,2026-03-10,2026-03-15,2026-03-15,Bucaramanga,Andina,Servientrega,Deportes,13.18,846625,34448
+ENV-1469,2026-04-10,2026-04-13,2026-04-17,Barranquilla,Caribe,Servientrega,Hogar,11.05,1507099,34386
+ENV-1470,2026-02-03,2026-02-05,2026-02-05,Bucaramanga,Andina,Inter Rapidísimo,Moda,8.27,2423907,24153
+ENV-1471,2026-06-29,2026-07-02,2026-07-06,Bucaramanga,Andina,Servientrega,Tecnología,11.15,2023030,31768
+ENV-1472,2026-05-18,2026-05-20,2026-05-21,Bogotá,Andina,Envía,Electrodomésticos,19.46,383384,35352
+ENV-1473,2026-05-27,2026-05-30,2026-06-01,Medellín,Andina,Envía,Deportes,15.25,1882753,32800
+ENV-1474,2026-04-06,2026-04-08,2026-04-07,Armenia,Eje Cafetero,Envía,Electrodomésticos,22.37,2408162,40344
+ENV-1475,2026-01-01,2026-01-03,2026-01-07,Bucaramanga,Andina,Envía,Hogar,11.36,732605,29132
+ENV-1476,2026-03-10,2026-03-12,2026-03-13,Armenia,Eje Cafetero,Servientrega,Electrodomésticos,15.37,1531516,35138
+ENV-1477,2026-01-04,2026-01-09,2026-01-09,Cartagena,Caribe,Inter Rapidísimo,Hogar,15.97,960113,35781
+ENV-1478,2026-01-16,2026-01-19,2026-01-19,Bucaramanga,Andina,Inter Rapidísimo,Electrodomésticos,15.0,2256549,31825
+ENV-1479,2026-01-24,2026-01-27,2026-01-26,Cali,Pacífica,Inter Rapidísimo,Tecnología,17.71,2390704,34439
+ENV-1480,2026-03-21,2026-03-24,2026-03-24,Medellín,Andina,Inter Rapidísimo,Tecnología,6.32,431721,20980
+ENV-1481,2026-01-02,2026-01-04,2026-01-08,Cali,Pacífica,Coordinadora,Tecnología,13.05,468332,32193
+ENV-1482,2026-05-08,2026-05-11,2026-05-11,Armenia,Eje Cafetero,Inter Rapidísimo,Tecnología,3.05,337575,16302
+ENV-1483,2026-06-09,2026-06-12,2026-06-12,Armenia,Eje Cafetero,Coordinadora,Tecnología,9.92,1504700,26674
+ENV-1484,2026-03-25,2026-03-27,2026-03-29,Medellín,Andina,Coordinadora,Tecnología,12.45,74336,30912
+ENV-1485,2026-06-01,2026-06-05,2026-06-07,Armenia,Eje Cafetero,Envía,Hogar,16.48,1687425,33276
+ENV-1486,2026-05-20,2026-05-22,2026-05-22,Cali,Pacífica,Coordinadora,Deportes,23.79,1931963,45725
+ENV-1487,2026-06-27,2026-06-30,2026-06-30,Bucaramanga,Andina,Servientrega,Electrodomésticos,15.22,1154816,37140
+ENV-1488,2026-06-12,2026-06-14,2026-06-14,Bucaramanga,Andina,Coordinadora,Tecnología,18.72,1492947,39862
+ENV-1489,2026-05-04,2026-05-08,2026-05-09,Bogotá,Andina,Envía,Hogar,12.9,1664471,27480
+ENV-1490,2026-02-02,2026-02-04,2026-02-06,Cartagena,Caribe,Coordinadora,Hogar,16.04,2323348,39635
+ENV-1491,2026-06-10,2026-06-13,2026-06-14,Armenia,Eje Cafetero,Servientrega,Hogar,2.24,2457166,17807
+ENV-1492,2026-06-28,2026-07-02,2026-07-04,Cali,Pacífica,Servientrega,Deportes,6.73,1543339,25384
+ENV-1493,2026-06-20,2026-06-25,2026-06-29,Armenia,Eje Cafetero,Servientrega,Electrodomésticos,9.37,1681974,27218
+ENV-1494,2026-04-11,2026-04-14,2026-04-18,Armenia,Eje Cafetero,Envía,Deportes,12.08,721296,27996
+ENV-1495,2026-01-12,2026-01-16,2026-01-16,Barranquilla,Caribe,Envía,Moda,1.62,424039,19944
+ENV-1496,2026-03-08,2026-03-12,2026-03-16,Bogotá,Andina,Inter Rapidísimo,Hogar,3.93,573714,15880
+ENV-1497,2026-03-06,2026-03-11,2026-03-11,Cali,Pacífica,Envía,Moda,7.28,486048,23736
+ENV-1498,2026-06-10,2026-06-12,2026-06-16,Cali,Pacífica,Servientrega,Tecnología,24.3,597439,48576
+ENV-1499,2026-06-17,2026-06-19,2026-06-18,Armenia,Eje Cafetero,Servientrega,Tecnología,8.62,318452,26228
